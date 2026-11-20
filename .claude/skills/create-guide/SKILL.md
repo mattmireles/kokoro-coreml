@@ -336,4 +336,4 @@ Output format:
 - Workflow: `create_guide_v1` in `/Users/mm/Documents/GitHub/llm-workflows`
 - Deep Research guide: `/Users/mm/Documents/GitHub/llm-workflows/README/guides/gemini/Gemini-Deep-Research-agents-guide.md`
 - Ingest skill: [`guide-ingest`](../guide-ingest/SKILL.md)
-- Advice skill: [`second-opinion`](../second-opinion/SKILL.md)
+- Advice skill: `second-opinion` (shared skill)

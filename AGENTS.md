@@ -121,6 +121,17 @@ any library or framework. Use these tools when you need current documentation:
 - Need current coremltools / PyTorch export / Metal docs? Use Context7
 - Working with a new conversion or runtime API? Get current docs instead of relying on potentially outdated knowledge
 
+## Checks
+
+Shared skills such as `audit-fix-loop` read this section for the repository's
+gates.
+
+- **Checks:** `pytest` (or `python -m pytest`) from the repository root. No
+  repo-wide lint command is configured; say so instead of inventing one. When
+  the change touches `kokoro.js/`, also run `npm test` there.
+- **Rubric:** [`README/Skills/phase-audit-rubric.md`](README/Skills/phase-audit-rubric.md).
+- **Never commit:** `tmp/`, generated audio, model weights, or run output.
+
 ## Documentation
 
 Every bug fix that can be guarded needs a named regression test before the work

@@ -169,4 +169,4 @@ both directions.
 
 - [Markdown authoring guide](../../../README/Guides/content/markdown-authoring-guide.md)
 - [Notes index (`README/Notes/README.md`)](../../../README/Notes/README.md)
-- Sibling skills: [`create-guide`](../create-guide/SKILL.md), [`second-opinion`](../second-opinion/SKILL.md)
+- Sibling skills: [`create-guide`](../create-guide/SKILL.md), `second-opinion` (shared skill)
