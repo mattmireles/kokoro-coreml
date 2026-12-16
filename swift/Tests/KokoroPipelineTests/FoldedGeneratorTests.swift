@@ -9,7 +9,11 @@ import XCTest
 final class FoldedGeneratorTests: XCTestCase {
     /// Deterministic logits for 2 x_pre frames: (22, 121), same formula as the fixture.
     private func fixtureSpec(frames: Int) -> [Float] {
-        (0..<(22 * frames)).map { i in Float(0.5 * sin(Double(i) * 0.37) + 0.1 * cos(Double(i) * 0.011)) }
+        (0..<(22 * frames)).map { (i: Int) -> Float in
+            let x = Double(i)
+            let value: Double = 0.5 * sin(x * 0.37) + 0.1 * cos(x * 0.011)
+            return Float(value)
+        }
     }
 
     func testTailMatchesTorchCustomSTFTInverseAcrossRows() throws {
