@@ -16,18 +16,26 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@eslint/js": "^9.15.0",
+    "@eslint/js": "^9.39.5",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.4",
-    "autoprefixer": "^10.4.20",
-    "eslint": "^9.15.0",
-    "eslint-plugin-react": "^7.37.2",
-    "eslint-plugin-react-hooks": "^5.0.0",
-    "eslint-plugin-react-refresh": "^0.4.14",
-    "globals": "^15.12.0",
-    "postcss": "^8.4.49",
-    "tailwindcss": "^3.4.15",
-    "vite": "^6.0.1"
+    "@vitejs/plugin-react": "^6.4.0",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.4.6"
+  },
+  "overrides": {
+    "@humanfs/node": "^0.16.8",
+    "brace-expansion": "^1.1.21",
+    "cross-spawn": "^7.1.1",
+    "flatted": "^3.4.2",
+    "semver": "^7.8.6",
+    "yaml": "^2.9.1"
   }
 }

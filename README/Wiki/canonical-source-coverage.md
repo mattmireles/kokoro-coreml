@@ -1,6 +1,6 @@
 ---
 title: Canonical Source Coverage
-last_synced: 2026-09-25
+last_synced: 2026-12-26
 coverage_index: true
 ---
 
@@ -57,6 +57,7 @@ This is a deterministic coverage index, not a current-belief page. It lists read
 - [README/Notes/Kokoro-strict-source-HAR-contract-folding-deep-research-prompt.md](../Notes/Kokoro-strict-source-HAR-contract-folding-deep-research-prompt.md)
 - [README/Notes/Kokoro-strict-source-HAR-representation-repair-deep-research-prompt.md](../Notes/Kokoro-strict-source-HAR-representation-repair-deep-research-prompt.md)
 - [README/Notes/README.md](../Notes/README.md)
+- [README/Notes/ane-folded-generator.md](../Notes/ane-folded-generator.md)
 - [README/Notes/apple-silicon-nvme-energy-measurement-create-guide-brief.md](../Notes/apple-silicon-nvme-energy-measurement-create-guide-brief.md)
 - [README/Notes/bakeoff-results-v1.md](../Notes/bakeoff-results-v1.md)
 - [README/Notes/bakeoff-results-v2.md](../Notes/bakeoff-results-v2.md)
@@ -66,6 +67,7 @@ This is a deterministic coverage index, not a current-belief page. It lists read
 - [README/Notes/coreml-compute-unit-ablation.md](../Notes/coreml-compute-unit-ablation.md)
 - [README/Notes/cs1-audio-quality-evaluation-2026-07-14.md](../Notes/cs1-audio-quality-evaluation-2026-07-14.md)
 - [README/Notes/debug-notes.md](../Notes/debug-notes.md)
+- [README/Notes/dependency-hygiene-2026-12-26.md](../Notes/dependency-hygiene-2026-12-26.md)
 - [README/Notes/external-bakeoff-phase0-api-audit.md](../Notes/external-bakeoff-phase0-api-audit.md)
 - [README/Notes/external-bakeoff-phase2-run-log.md](../Notes/external-bakeoff-phase2-run-log.md)
 - [README/Notes/fixed-cost-latency-fit.md](../Notes/fixed-cost-latency-fit.md)
@@ -90,6 +92,8 @@ This is a deterministic coverage index, not a current-belief page. It lists read
 - [README/Notes/moe-ssd-dram-prefetch-results.md](../Notes/moe-ssd-dram-prefetch-results.md)
 - [README/Notes/monolithic-coreml-control-experiment.md](../Notes/monolithic-coreml-control-experiment.md)
 - [README/Notes/mrt2-public-repo-sync-2026-07-14.md](../Notes/mrt2-public-repo-sync-2026-07-14.md)
+- [README/Notes/paper-cs1-frozen-rerun-2026-10-20.md](../Notes/paper-cs1-frozen-rerun-2026-10-20.md)
+- [README/Notes/paper-cs1-hybrid-rerun-2026-10-23.md](../Notes/paper-cs1-hybrid-rerun-2026-10-23.md)
 - [README/Notes/performance-notes.md](../Notes/performance-notes.md)
 - [README/Notes/stage-compute-policy-ablation.md](../Notes/stage-compute-policy-ablation.md)
 - [README/SDK.md](../SDK.md)

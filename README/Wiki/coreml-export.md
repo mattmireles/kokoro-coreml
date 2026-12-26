@@ -1,6 +1,6 @@
 ---
 title: CoreML Export
-last_synced: 2026-09-24
+last_synced: 2026-12-26
 sources:
   - README/coreml-conversion-guide.md
   - README/COREML_EXPORT_SUMMARY.md

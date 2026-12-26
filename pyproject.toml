@@ -16,14 +16,14 @@ classifiers = [
     "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent"
 ]
-requires-python = ">=3.10, <3.13"
+requires-python = ">=3.11, <3.13"
 dependencies = [
     "coremltools==8.3.0",
     "huggingface_hub",
     "loguru",
     "misaki[en]>=0.9.4",
     "numpy",
-    "torch",
+    "torch>=2.13,<2.16",
     "torchaudio",
     "transformers"
 ]
@@ -41,3 +41,6 @@ Repository = "https://github.com/hexgrad/kokoro"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[dependency-groups]
+dev = ["pytest"]
