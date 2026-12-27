@@ -121,6 +121,17 @@ any library or framework. Use these tools when you need current documentation:
 - Need current coremltools / PyTorch export / Metal docs? Use Context7
 - Working with a new conversion or runtime API? Get current docs instead of relying on potentially outdated knowledge
 
+## Checks
+
+Shared skills such as `audit-fix-loop` read this section for the repository's
+gates.
+
+- **Checks:** `pytest` (or `python -m pytest`) from the repository root. No
+  repo-wide lint command is configured; say so instead of inventing one. When
+  the change touches `kokoro.js/`, also run `npm test` there.
+- **Rubric:** [`README/Skills/phase-audit-rubric.md`](README/Skills/phase-audit-rubric.md).
+- **Never commit:** `tmp/`, generated audio, model weights, or run output.
+
 ## Documentation
 
 Every bug fix that can be guarded needs a named regression test before the work
@@ -128,15 +139,15 @@ is complete. If the fix cannot be guarded, record `Not testable: <reason>` in
 the plan or notes.
 
 Inline code documentation standards live in the `documentation` skill
-(`.claude/skills/documentation/`). Use it when writing or reviewing docstrings,
+(`~/.claude/skills/documentation/`). Use it when writing or reviewing docstrings,
 file headers, state docs, or constants.
 
 Markdown authoring and markdown lint cleanup live in the `markdown` skill
-(`.claude/skills/markdown/`).
+(`~/.claude/skills/markdown/`).
 
 Notes go in `README/Notes/` and should usually be consolidated into an existing
 high-level notes document. Use the `write-notes` skill
-(`.claude/skills/write-notes/`) plus the
+(`~/.claude/skills/write-notes/`) plus the
 [Notes template](README/Templates/Notes-template.md).
 
 Plans go in `README/Plans/` (use [Plans template](README/Templates/Plans-template.md)).

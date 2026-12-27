@@ -46,7 +46,7 @@ export default function App() {
           // Collect the blobs
           setChunks((prev) => [...prev, e.data.audio]);
           break;
-        case "complete":
+        case "complete": {
           // Generation complete: merge blobs and play
           const fullBlob = new Blob(chunks, { type: "audio/wav" });
           const audioUrl = URL.createObjectURL(fullBlob);
@@ -60,6 +60,7 @@ export default function App() {
           setChunks([]); // Clear chunks for the next run
           setStatus("ready");
           break;
+        }
       }
     };
 

@@ -205,4 +205,4 @@ PyTorch” when labels are `coreml` vs `pytorch`.
 - [bakeoff](../bakeoff/SKILL.md) — render Config F clips and timings.
 - [coreml-validate](../coreml-validate/skill.md) — numeric parity before
   listening.
-- [write-notes](../write-notes/SKILL.md) — institutional memory after verdicts.
+- `write-notes` skill — institutional memory after verdicts.

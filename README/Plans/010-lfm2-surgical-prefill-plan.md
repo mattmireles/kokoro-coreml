@@ -1,7 +1,7 @@
 # LFM2.5 Surgical Prefill Experiment Plan
 
 **Date:** 2026-07-20
-**Status:** Terminal KILL at G1a (Phases 0-3 complete; publication closeout in progress)
+**Status:** Killed (Terminal KILL at G1a 2026-07-20; publication closeout archived 2026-12-06)
 
 > Plan-of-record for the spec
 > `README/Notes/lfm2-surgical-experiment-spec-v1.1.md` (checked in alongside

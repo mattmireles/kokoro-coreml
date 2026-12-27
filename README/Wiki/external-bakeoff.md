@@ -1,6 +1,6 @@
 ---
 title: External Bakeoff
-last_synced: 2026-09-24
+last_synced: 2026-12-26
 sources:
   - README/Notes/external-bakeoff-phase0-api-audit.md
   - README/Notes/external-bakeoff-phase2-run-log.md

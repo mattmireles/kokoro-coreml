@@ -1,6 +1,6 @@
 ---
 title: Runtime Boundary
-last_synced: 2026-09-24
+last_synced: 2026-12-26
 sources:
   - README.md
   - README/SDK.md
